@@ -131,6 +131,10 @@ def generate_splits(config: DatasetConfig):
 
 if __name__ == "__main__":
     
+    """WARNING: train/val uses base_seed=0, 20/20, test 0; 
+    test uses base_seed=1000, train/val 0, test 50;
+    Either run overwrites runs.csv and they need to be merged afterwards"""
+    
     dataset_config = DatasetConfig(
         n_train=20,                             # 20 training runs (diminishing returns after 20)
         n_val=20,                               # 20 validation runs (diminishing returns after 20)
